@@ -1,14 +1,19 @@
- <!DOCTYPE html>
- <html>
+<!DOCTYPE html>
+<html lang="ru">
 	<head>
-     <meta charset="utf-8"> 
-	 <meta name="author" content="Дарья Мейстер">
-     <meta name="description" content="Тестовая страница">	 
-	 <meta name="keywords" content="тест, html">
+		<meta charset="utf-8"> 
+		<meta name="author" content="Дарья Мейстер">
+		<meta name="description" content="Тестовая страница">	 
+		<meta name="keywords" content="тест, html">
 	 <!-- метаданные - слова, которые описывают данную страницу. указываются по сути для роботов и поисковиков, чтобы те понимали, что находится на данной странице -->
 	 <title>Главная страница</title>
+	 
+	 <link rel="stylesheet" href="css/main.css"> <!-- подключение css-файла -->
+	 
+	 <script src="js/main.js"></script> <!-- подключение java script-файла. желательно указывать перед закрывающимся тегом боди -->
+	 
 	</head>
-	<body>
+		<body>
 		<!-- комментирование -->
 		<h1>Заголовок 1</h1>
 		<h2>Заголовок 2</h2>
@@ -60,6 +65,11 @@
 		  return "Some"
 		}</pre> <!-- сохранение всех отступов и пробелов, пропусков слов-->
 		
+		<a href="#bottomOfPage">Вниз<a>
+		<a href="">Перейти<a>
+		<a name="bottomOfPage"><a> 
+		
+		<!-- Якорь ссылка -->
 		
 		<!-- Пронумерованный список -->
 		<ol>
@@ -114,7 +124,6 @@
 			<li>ААААА</li>
 		</ul>
 		
-		
 		<!-- Атрибуты - описание допольнительного функционала какого-либо тега, можно указать всплывающую подсказку, добавить ширину и длину объекта -->
 		<!-- например, title можно применить ко всем тегам -->
 		<p> title="есть у всех"</p>
@@ -123,8 +132,24 @@
 		
 		<p title="">Some text</p>
 		
-		
 		<a href="https://github.com/notesombres" title="нажми на меня">Перейти на GitHub</a>
+		
+		<h1 align="center" title="Привет">Заголовок</h1>
+		<p align="center"><small>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diem nonummy nibh euismod tincidunt ut lacreet dolore magna aliguam erat volutpat.<small></p>
+		<h1>fff</h1>
+		
+		<a href="https://github.com/notesombres" target="_self">Вниз<a>
+		<a href="https://github.com/notesombres" target="_blank">Вниз<a> <!-- target - открыть в новой вкладке -->
+		
+		<a href="test2.html" target="_blank">Про наc</a> <!-- переход в другой html-файл-->
+		
+		<a href="mailto:krakra0krakra@gmail.com">Написать<br></a> <!-- Писать на почту -->
+		
+		<img src="https://img.magnific.com/free-photo/blue-bird-3d-illustration_183364-123356.jpg?semt=ais_hybrid&w=740&q=80" width="150px" height="auto" title="aaaa" alt="пингвин" border="2">
+		<img src="Изображения/blue-bird.jpg" height="150px" weight="auto" border="2" align="top" alt="пингвин">
+		
+		<div align="center">aaaaa</div>
+		<div align="center">aaaaa</div>
 		
 	</body>
  </html>
